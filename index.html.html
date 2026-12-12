@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Jaime Herrera Molina | Liderazgo, Salud y Gestión Pública — Carepa</title>
+  <meta name="description" content="Portal institucional del Dr. Jaime Andrés Herrera Molina. Odontólogo, especialista en Gerencia y Auditoría en Salud y Finanzas Públicas. Liderazgo social y comunitario en Carepa, Antioquia." />
+  
+  <!-- Tipografías Institucionales: Playfair Display (Autoridad) + Plus Jakarta Sans (Modernidad y lectura) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#071326',
+              900: '#0B1F3A',
+              800: '#132F54',
+              700: '#1D4375',
+            },
+            gold: {
+              400: '#D9B45B',
+              500: '#C59B38',
+              600: '#A67E22',
+            },
+            emeraldInst: {
+              600: '#0D7A5F',
+              700: '#095C47',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .hero-pattern {
+      background-color: #0B1F3A;
+      background-image: radial-gradient(rgba(197, 155, 56, 0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-navy-900 selection:text-white">
+
+  <!-- BARRA SUPERIOR INSTITUCIONAL -->
+  <div class="bg-navy-950 text-slate-300 text-xs py-2 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-2">
+      <div class="flex items-center gap-4">
+        <span class="inline-flex items-center gap-1.5 text-gold-400 font-medium">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Carepa, Urabá Antioqueño
+        </span>
+        <span class="hidden sm:inline text-slate-500">|</span>
+        <span class="hidden sm:inline italic text-slate-300">«Carepa somos todos»</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="mailto:comunicaciones@jaimeherrera.com.co" class="hover:text-white transition inline-flex items-center gap-1">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-gold-400"></i>
+          <span class="hidden md:inline">comunicaciones@jaimeherrera.com.co</span>
+        </a>
+        <div class="flex items-center gap-2.5 border-l border-white/15 pl-3">
+          <a href="https://web.facebook.com/jaimeh2022/" target="_blank" rel="noopener noreferrer" aria-label="Facebook Oficial" class="hover:text-gold-400 transition">
+            <i data-lucide="facebook" class="w-3.5 h-3.5"></i>
+          </a>
+          <a href="https://www.instagram.com/jaimeherreramolina" target="_blank" rel="noopener noreferrer" aria-label="Instagram Oficial" class="hover:text-gold-400 transition">
+            <i data-lucide="instagram" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVEGACIÓN PRINCIPAL -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Monograma Institucional JH -->
+        <a href="#inicio" class="flex items-center gap-3.5 group">
+          <div class="w-11 h-11 rounded-lg bg-navy-900 border border-gold-500/60 flex items-center justify-center shadow-sm group-hover:bg-navy-800 transition">
+            <span class="font-serif text-xl font-bold tracking-tight text-gold-400">JH</span>
+          </div>
+          <div>
+            <span class="block font-serif text-lg sm:text-xl font-bold text-navy-900 leading-tight">Dr. Jaime Herrera</span>
+            <span class="block text-[11px] uppercase tracking-[0.18em] text-slate-500 font-semibold">Carepa Somos Todos</span>
+          </div>
+        </a>
+
+        <!-- Menú Desktop -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-700">
+          <a href="#trayectoria" class="hover:text-navy-900 transition">Trayectoria</a>
+          <a href="#ejes" class="hover:text-navy-900 transition">Visión y Ejes</a>
+          <a href="#sala-prensa" class="hover:text-navy-900 transition">Sala de Prensa</a>
+          <a href="#ubicacion" class="hover:text-navy-900 transition">Territorio</a>
+          <a href="#contacto" class="px-5 py-2.5 rounded-lg bg-navy-900 text-white hover:bg-navy-800 transition shadow-sm inline-flex items-center gap-2">
+            <i data-lucide="message-square" class="w-4 h-4 text-gold-400"></i>
+            Buzón Ciudadano
+          </a>
+        </nav>
+
+        <!-- Botón Menú Móvil -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-navy-900 hover:bg-slate-100" aria-label="Abrir menú">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#trayectoria" class="block py-2 px-3 rounded-md text-slate-700 hover:bg-slate-50 font-medium">Trayectoria Profesional y Política</a>
+      <a href="#ejes" class="block py-2 px-3 rounded-md text-slate-700 hover:bg-slate-50 font-medium">Ejes de Gestión Comunitaria</a>
+      <a href="#sala-prensa" class="block py-2 px-3 rounded-md text-slate-700 hover:bg-slate-50 font-medium">Sala de Prensa y Noticias</a>
+      <a href="#ubicacion" class="block py-2 px-3 rounded-md text-slate-700 hover:bg-slate-50 font-medium">Carepa en el Mapa</a>
+      <a href="#contacto" class="block py-2.5 px-3 rounded-md bg-navy-900 text-white text-center font-semibold mt-2">Contacto / Buzón Ciudadano</a>
+    </div>
+  </header>
+
+  <!-- 1. PORTADA (HERO SECTION) -->
+  <section id="inicio" class="hero-pattern text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Columna Texto -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-gold-500/40 text-gold-400 text-xs font-semibold tracking-wider uppercase">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            Odontólogo · Gerente en Salud · Líder Comunitario
+          </div>
+          
+          <h1 class="font-serif text-3xl sm:text-5xl lg:text-[52px] font-bold leading-[1.15] text-white">
+            Experiencia gerencial, rigor técnico y compromiso real con <span class="text-gold-400">Carepa</span>.
+          </h1>
+          
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Soy <strong>Jaime Andrés Herrera Molina</strong>, odontólogo de la Universidad de Antioquia, especialista en Gerencia y Auditoría en Salud y Finanzas Públicas. He dedicado más de dos décadas al servicio hospitalario en Urabá y al liderazgo social bajo una convicción firme: <strong>Carepa somos todos</strong>.
+          </p>
+
+          <!-- Botones de Acción -->
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a href="#trayectoria" class="px-6 py-3.5 rounded-lg bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm sm:text-base transition shadow-lg inline-flex items-center gap-2">
+              Conoce mi trayectoria
+              <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+            </a>
+            <a href="#contacto" class="px-6 py-3.5 rounded-lg bg-white/10 hover:bg-white/15 border border-white/25 text-white font-semibold text-sm sm:text-base transition inline-flex items-center gap-2">
+              <i data-lucide="send" class="w-4 h-4 text-gold-400"></i>
+              Contacto / Buzón ciudadano
+            </a>
+          </div>
+
+          <!-- Indicadores de Respaldo -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-xl">
+            <div>
+              <span class="block font-serif text-2xl sm:text-3xl font-bold text-gold-400">+25 años</span>
+              <span class="text-xs text-slate-300">Experiencia en salud y gerencia hospitalaria</span>
+            </div>
+            <div>
+              <span class="block font-serif text-2xl sm:text-3xl font-bold text-gold-400">3 posgrados</span>
+              <span class="text-xs text-slate-300">U. de Antioquia, U. CES y U. Luis Amigó</span>
+            </div>
+            <div>
+              <span class="block font-serif text-2xl sm:text-3xl font-bold text-gold-400">13.370</span>
+              <span class="text-xs text-slate-300">Votos de respaldo ciudadano en Carepa</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Retrato Profesional -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative mx-auto max-w-md">
+            <div class="absolute -inset-3 rounded-2xl bg-gradient-to-tr from-gold-500/30 to-emerald-500/20 blur-lg"></div>
+            <div class="relative rounded-2xl overflow-hidden border-2 border-gold-500/40 bg-navy-800 shadow-2xl">
+              <img 
+                src="images/hero.jpg" 
+                alt="Dr. Jaime Andrés Herrera Molina" 
+                class="w-full h-[460px] object-cover object-top"
+                onerror="this.src='https://placehold.co/600x750/132F54/FFFFFF?text=Dr.+Jaime+Herrera'"
+              />
+              <div class="bg-navy-950/95 px-6 py-4 border-t border-white/10 flex items-center justify-between">
+                <div>
+                  <p class="font-serif font-bold text-white text-base">Dr. Jaime Andrés Herrera Molina</p>
+                  <p class="text-xs text-gold-400">Exgerente Hospital Francisco Luis Jiménez Martínez</p>
+                </div>
+                <span class="px-2.5 py-1 rounded bg-emeraldInst-600/30 border border-emerald-400/30 text-emerald-300 text-[11px] font-semibold">
+                  Carepa
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. PERFIL Y TRAYECTORIA (DOBLE FACETA) -->
+  <section id="trayectoria" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-emeraldInst-600">Perfil Integral</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">
+          Vocación en Salud, Rigor Gerencial y Liderazgo Social
+        </h2>
+        <p class="text-slate-600 mt-4 text-base sm:text-lg">
+          Una trayectoria construida desde la atención clínica y la dirección hospitalaria en Urabá, complementada con el trabajo directo junto a las comunidades urbanas y rurales de Carepa.
+        </p>
+      </div>
+
+      <!-- Dos Columnas Equilibradas -->
+      <div class="grid lg:grid-cols-2 gap-10">
+        
+        <!-- COLUMNA 1: SALUD, ODONTOLOGÍA Y GERENCIA PÚBLICA -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50/70 overflow-hidden shadow-sm flex flex-col">
+          <div class="h-72 overflow-hidden relative bg-navy-900">
+            <img 
+              src="images/salud-gerencia.jpg" 
+              alt="Dr. Jaime Herrera en gestión hospitalaria y salud" 
+              class="w-full h-full object-cover object-center"
+              onerror="this.src='https://placehold.co/800x500/0B1F3A/FFFFFF?text=Vocacion+en+Salud+y+Gerencia'"
+            />
+            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-navy-950/90 via-navy-950/50 to-transparent p-6">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emeraldInst-600 text-white text-xs font-semibold">
+                <i data-lucide="stethoscope" class="w-3.5 h-3.5"></i> Salud y Administración Hospitalaria
+              </span>
+            </div>
+          </div>
+
+          <div class="p-8 flex-1 flex flex-col justify-between space-y-6">
+            <div>
+              <h3 class="font-serif text-2xl font-bold text-navy-900">
+                Formación Académica y Dirección en Salud
+              </h3>
+              <p class="text-slate-600 text-sm leading-relaxed mt-3">
+                Graduado como <strong>Odontólogo de la Universidad de Antioquia</strong> (1996), fortaleció su perfil administrativo como <strong>Especialista en Finanzas Públicas</strong> (Universidad Católica Luis Amigó, 1997) y <strong>Especialista en Gerencia y Auditoría en Salud</strong> (Universidad CES / U. de Antioquia, 2002).
+              </p>
+
+              <!-- Hitos Laborales Destacados -->
+              <div class="mt-6 space-y-3 border-l-2 border-emeraldInst-600 pl-4">
+                <div>
+                  <span class="text-xs font-bold text-emeraldInst-700 uppercase">Gerencia Hospitalaria Regional</span>
+                  <p class="text-sm text-slate-700 font-medium">Gerente del Hospital Francisco Luis Jiménez Martínez de Carepa (2012 – 2014) y del Hospital La Anunciación de Mutatá (2016 – 2019).</p>
+                </div>
+                <div>
+                  <span class="text-xs font-bold text-emeraldInst-700 uppercase">Dirección y Calidad en Salud</span>
+                  <p class="text-sm text-slate-700 font-medium">Gerente y Asesor Financiero y de Calidad en Famisalud Premium SAS en Turbo (2003 – 2020) y Subgerente de Salud en la E.S.E. Hospital San Rafael de Itagüí.</p>
+                </div>
+                <div>
+                  <span class="text-xs font-bold text-emeraldInst-700 uppercase">Ejercicio Odontológico</span>
+                  <p class="text-sm text-slate-700 font-medium">Coordinador Odontológico en el Hospital Francisco Valderrama (Turbo), Coordinador en Medellín y Odontólogo en Clínica Central Someda.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Botón desplegable para ver hoja de vida cronológica completa -->
+            <div>
+              <button onclick="toggleCronologia()" class="text-sm font-semibold text-navy-900 hover:text-emeraldInst-700 inline-flex items-center gap-1.5 transition">
+                <i data-lucide="list-checks" class="w-4 h-4 text-gold-600"></i>
+                <span id="cronologia-btn-text">Ver línea de tiempo laboral detallada (1996 – 2020)</span>
+              </button>
+              <div id="cronologia-detalle" class="hidden mt-4 p-4 rounded-xl bg-white border border-slate-200 text-xs text-slate-600 space-y-2">
+                <p><strong>2019 – 2020:</strong> Asesor de Calidad — Famisalud Premium SAS (Turbo).</p>
+                <p><strong>2016 – 2019:</strong> Gerente — Hospital La Anunciación (Mutatá).</p>
+                <p><strong>2014 – 2016:</strong> Asesor Financiero y de Calidad — Famisalud Premium SAS (Turbo).</p>
+                <p><strong>2012 – 2014:</strong> Gerente — Hospital Francisco Luis Jiménez Martínez (Carepa).</p>
+                <p><strong>2003 – 2012:</strong> Gerente y Asesor Financiero/Calidad — Famisalud Premium SAS (Turbo).</p>
+                <p><strong>1999 – 2003:</strong> Odontólogo — Clínica Central Someda (Turbo).</p>
+                <p><strong>1997 – 1999:</strong> Coordinador de Odontología — Medellín.</p>
+                <p><strong>1996 – 1997:</strong> Coordinador Odontológico — Hospital Francisco Valderrama (Turbo).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- COLUMNA 2: TRAYECTORIA POLÍTICA Y LIDERAZGO SOCIAL -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50/70 overflow-hidden shadow-sm flex flex-col">
+          <div class="h-72 overflow-hidden relative bg-navy-900">
+            <img 
+              src="images/politico.jpg" 
+              alt="Dr. Jaime Herrera en encuentro comunitario en Carepa" 
+              class="w-full h-full object-cover object-top"
+              onerror="this.src='https://placehold.co/800x500/0B1F3A/FFFFFF?text=Liderazgo+Social+y+Politico'"
+            />
+            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-navy-950/90 via-navy-950/50 to-transparent p-6">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gold-500 text-navy-950 text-xs font-bold">
+                <i data-lucide="users" class="w-3.5 h-3.5"></i> Liderazgo Social y Servicio Público
+              </span>
+            </div>
+          </div>
+
+          <div class="p-8 flex-1 flex flex-col justify-between space-y-6">
+            <div>
+              <h3 class="font-serif text-2xl font-bold text-navy-900">
+                11 Años Construyendo Confianza en el Territorio
+              </h3>
+              <p class="text-slate-600 text-sm leading-relaxed mt-3">
+                Más allá de las coyunturas electorales, su compromiso con Carepa ha sido permanente. A través del movimiento ciudadano <strong>Carepa Somos Todos</strong>, ha consolidado un liderazgo cercano que escucha tanto a las familias de los barrios urbanos como a los productores y habitantes de las veredas.
+              </p>
+
+              <div class="mt-6 space-y-3 border-l-2 border-gold-500 pl-4">
+                <div>
+                  <span class="text-xs font-bold text-gold-600 uppercase">Respaldo Ciudadano Sostenido</span>
+                  <p class="text-sm text-slate-700 font-medium">Tres candidaturas a la Alcaldía de Carepa (2015, 2019 y 2023) con un acumulado histórico de <strong>13.370 votos</strong> de opinión y respaldo comunitario.</p>
+                </div>
+                <div>
+                  <span class="text-xs font-bold text-gold-600 uppercase">Gestión Social Permanente</span>
+                  <p class="text-sm text-slate-700 font-medium">Articulación de jornadas comunitarias, espacios de integración familiar, apoyo a la niñez y mesas de diálogo rural en todo el municipio.</p>
+                </div>
+                <div>
+                  <span class="text-xs font-bold text-gold-600 uppercase">Transparencia Comprobada</span>
+                  <p class="text-sm text-slate-700 font-medium">Una hoja de vida pública limpia, respaldada por su formación como auditor y especialista en finanzas públicas.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cita destacada -->
+            <blockquote class="p-4 rounded-xl bg-navy-900 text-white border-l-4 border-gold-400">
+              <p class="font-serif italic text-sm text-slate-100">
+                «El verdadero liderazgo no aparece cada cuatro años; se construye todos los días escuchando a nuestra gente en cada barrio y cada vereda. Porque Carepa somos todos.»
+              </p>
+            </blockquote>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. EJES DE GESTIÓN Y VISIÓN COMUNITARIA -->
+  <section id="ejes" class="py-20 bg-slate-100 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Visión para Carepa</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">
+            Pilares de Trabajo Social y Gestión Pública
+          </h2>
+        </div>
+        <p class="text-slate-600 text-sm sm:text-base max-w-md">
+          Cuatro líneas estratégicas que articulan su experiencia administrativa con las prioridades reales de las familias carepenses.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Tarjeta 1 -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-emeraldInst-600/10 text-emeraldInst-700 flex items-center justify-center mb-5">
+            <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-navy-900 mb-2.5">Salud Digna y Preventiva</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Fortalecimiento de la atención primaria, humanización de los servicios de salud y brigadas preventivas que lleguen a quienes más lo necesitan.
+          </p>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-navy-900/10 text-navy-900 flex items-center justify-center mb-5">
+            <i data-lucide="landmark" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-navy-900 mb-2.5">Finanzas Sanas y Control</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Gestión pública guiada por criterios técnicos de auditoría, eficiencia presupuestal y absoluta transparencia en cada recurso invertido.
+          </p>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-600 flex items-center justify-center mb-5">
+            <i data-lucide="sprout" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-navy-900 mb-2.5">Carepa Rural Productiva</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Presencia activa en las veredas para construir soluciones junto a las familias campesinas, mejorando vías, bienestar y oportunidades en el campo.
+          </p>
+        </div>
+
+        <!-- Tarjeta 4 -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-emeraldInst-600/10 text-emeraldInst-700 flex items-center justify-center mb-5">
+            <i data-lucide="hand-heart" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-navy-900 mb-2.5">Tejido Social y Familia</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Programas de integración comunitaria, protección a la infancia y espacios de participación ciudadana donde todas las voces cuenten.
+          </p>
+        </div>
+      </div>
+
+      <!-- Franja Visual Despacho + Comunidad -->
+      <div class="mt-12 grid md:grid-cols-2 gap-6">
+        <div class="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm grid sm:grid-cols-5">
+          <img src="images/despacho.jpg" alt="Dr. Jaime Herrera en planificación institucional" class="sm:col-span-2 w-full h-52 sm:h-full object-cover" onerror="this.src='https://placehold.co/400x400/132F54/FFFFFF?text=Planificacion'" />
+          <div class="sm:col-span-3 p-6 flex flex-col justify-center">
+            <span class="text-xs font-bold uppercase tracking-wider text-navy-700">Planificación y Rigor</span>
+            <h4 class="font-serif text-lg font-bold text-navy-900 mt-1">Capacidad técnica para ejecutar</h4>
+            <p class="text-slate-600 text-sm mt-2">
+              La experiencia dirigiendo instituciones hospitalarias garantiza conocimiento real de contratación pública, calidad asistencial y administración eficiente.
+            </p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm grid sm:grid-cols-5">
+          <img src="images/comunidad-ninos.jpg" alt="Dr. Jaime Herrera compartiendo con niños en Carepa" class="sm:col-span-2 w-full h-52 sm:h-full object-cover" onerror="this.src='https://placehold.co/400x400/0D7A5F/FFFFFF?text=Comunidad'" />
+          <div class="sm:col-span-3 p-6 flex flex-col justify-center">
+            <span class="text-xs font-bold uppercase tracking-wider text-emeraldInst-700">Cercanía Humana</span>
+            <h4 class="font-serif text-lg font-bold text-navy-900 mt-1">Compromiso con la niñez y las familias</h4>
+            <p class="text-slate-600 text-sm mt-2">
+              El trabajo social se vive en la calle, acompañando jornadas recreativas y escuchando de primera mano las alegrías y retos de nuestra comunidad.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SALA DE PRENSA / NOTICIAS Y ACTUALIDAD (SECCIÓN CLAVE INTERACTIVA) -->
+  <section id="sala-prensa" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-emeraldInst-600">Actualidad Institucional</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">
+            Sala de Prensa y Gestión en Territorio
+          </h2>
+          <p class="text-slate-600 mt-2 max-w-2xl">
+            Archivo oficial de recorridos comunitarios, entrevistas en medios regionales y pronunciamientos de interés para Carepa.
+          </p>
+        </div>
+
+        <!-- Botón Demo para mostrar al Dr. Jaime cómo se publican noticias fácilmente -->
+        <button onclick="openPublisherModal()" class="self-start md:self-auto px-4 py-2.5 rounded-lg border border-navy-900/20 bg-slate-50 hover:bg-navy-900 hover:text-white text-navy-900 text-xs font-bold transition inline-flex items-center gap-2 shadow-sm">
+          <i data-lucide="plus-circle" class="w-4 h-4 text-gold-500"></i>
+          Simular nueva publicación (Demo CMS)
+        </button>
+      </div>
+
+      <!-- Cuadrícula Dinámica de Noticias -->
+      <div id="news-grid" class="grid md:grid-cols-3 gap-8">
+        <!-- Las tarjetas se renderizan desde JavaScript para permitir lectura completa y simulación en vivo -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. UBICACIÓN EN GOOGLE MAPS (CAREPA, ANTIOQUIA) -->
+  <section id="ubicacion" class="py-16 bg-slate-100 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm grid lg:grid-cols-12">
+        <div class="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-center space-y-5">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Presencia Territorial</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900">
+            Arraigado en Carepa, Corazón de Urabá
+          </h2>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Desde el casco urbano hasta nuestras veredas y corregimientos, mantenemos un punto de encuentro abierto para escuchar propuestas ciudadanas, liderazgos sociales y proyectos comunitarios.
+          </p>
+          <div class="space-y-3 pt-2 text-sm text-slate-700">
+            <div class="flex items-start gap-3">
+              <i data-lucide="map-pin" class="w-5 h-5 text-emeraldInst-600 shrink-0 mt-0.5"></i>
+              <span><strong>Municipio:</strong> Carepa, Antioquia — Subregión de Urabá, Colombia.</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <i data-lucide="clock" class="w-5 h-5 text-emeraldInst-600 shrink-0 mt-0.5"></i>
+              <span><strong>Atención Ciudadana:</strong> Lunes a viernes · Coordinación previa vía WhatsApp o Buzón Digital.</span>
+            </div>
+          </div>
+          <div class="pt-2">
+            <a href="https://maps.google.com/?q=Carepa,Antioquia,Colombia" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-navy-900 hover:text-emeraldInst-700 transition">
+              Abrir ubicación en Google Maps
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 min-h-[320px] bg-slate-200">
+          <iframe 
+            title="Mapa de Carepa, Antioquia"
+            src="https://www.google.com/maps?q=Carepa,+Antioquia,+Colombia&output=embed" 
+            class="w-full h-full min-h-[320px] border-0" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. CANAL DIRECTO CON LA COMUNIDAD (CONTACTO Y BUZÓN CIUDADANO) -->
+  <section id="contacto" class="py-20 bg-navy-900 text-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Información de Contacto Directo -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Escucha Activa</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">
+            Canal Directo con la Comunidad
+          </h2>
+          <p class="text-slate-300 text-base leading-relaxed">
+            Su opinión, inquietud o propuesta comunitaria es fundamental para seguir construyendo soluciones reales. Escríbanos directamente a través del buzón ciudadano o conéctese por nuestros canales oficiales.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <!-- Botón WhatsApp Institucional -->
+            <a href="https://wa.me/573025773118?text=Hola%20Dr.%20Jaime%20Herrera,%20le%20escribo%20desde%20su%20portal%20institucional." target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 rounded-xl bg-emeraldInst-600 hover:bg-emeraldInst-700 transition shadow-lg">
+              <div class="w-11 h-11 rounded-lg bg-white/15 flex items-center justify-center shrink-0">
+                <i data-lucide="phone-call" class="w-5 h-5 text-white"></i>
+              </div>
+              <div>
+                <span class="block text-xs uppercase tracking-wider text-emerald-100 font-semibold">WhatsApp Institucional</span>
+                <span class="block text-lg font-bold text-white">+57 302 577 3118</span>
+              </div>
+            </a>
+
+            <!-- Correo Oficial -->
+            <a href="mailto:comunicaciones@jaimeherrera.com.co" class="flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-white/15 hover:bg-white/10 transition">
+              <div class="w-11 h-11 rounded-lg bg-gold-500/20 flex items-center justify-center shrink-0">
+                <i data-lucide="mail" class="w-5 h-5 text-gold-400"></i>
+              </div>
+              <div>
+                <span class="block text-xs uppercase tracking-wider text-slate-400 font-semibold">Correo de Prensa y Contacto</span>
+                <span class="block text-sm sm:text-base font-semibold text-white">comunicaciones@jaimeherrera.com.co</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Redes Sociales -->
+          <div class="pt-4">
+            <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-3">Redes Sociales Oficiales</p>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://web.facebook.com/jaimeh2022/" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 text-sm font-medium inline-flex items-center gap-2 transition">
+                <i data-lucide="facebook" class="w-4 h-4 text-gold-400"></i> Facebook Oficial
+              </a>
+              <a href="https://www.instagram.com/jaimeherreramolina" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 text-sm font-medium inline-flex items-center gap-2 transition">
+                <i data-lucide="instagram" class="w-4 h-4 text-gold-400"></i> @jaimeherreramolina
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulario Buzón Ciudadano -->
+        <div class="lg:col-span-7 bg-white text-slate-800 rounded-2xl p-8 sm:p-10 shadow-2xl">
+          <h3 class="font-serif text-2xl font-bold text-navy-900">Buzón Ciudadano Digital</h3>
+          <p class="text-slate-500 text-sm mt-1 mb-6">Complete los datos y su mensaje llegará directamente a nuestro equipo de gestión comunitaria.</p>
+
+          <form id="citizen-form" class="space-y-5">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Nombre completo *</label>
+                <input type="text" id="form-nombre" required placeholder="Ej. Carlos Martínez" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Teléfono / WhatsApp *</label>
+                <input type="tel" id="form-telefono" required placeholder="Ej. 300 000 0000" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none text-sm" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Barrio o Vereda de Carepa</label>
+                <input type="text" id="form-sector" placeholder="Ej. Pueblo Nuevo, Piedras Blancas, Centro..." class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Tema del mensaje</label>
+                <select id="form-tema" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none text-sm bg-white">
+                  <option value="Propuesta Comunitaria">Propuesta Comunitaria</option>
+                  <option value="Salud y Bienestar">Salud y Bienestar</option>
+                  <option value="Invitación a Reunión / Sector">Invitación a Reunión en Barrio o Vereda</option>
+                  <option value="Prensa y Medios">Prensa y Medios de Comunicación</option>
+                  <option value="Otro Asunto">Otro Asunto</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Su mensaje o inquietud *</label>
+              <textarea id="form-mensaje" rows="4" required placeholder="Cuéntenos cómo podemos trabajar juntos por su comunidad..." class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/15 outline-none text-sm"></textarea>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+              <button type="submit" class="px-7 py-3.5 rounded-lg bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm transition shadow-md inline-flex items-center gap-2">
+                <i data-lucide="send" class="w-4 h-4 text-gold-400"></i>
+                Enviar al Buzón Ciudadano
+              </button>
+              <span class="text-xs text-slate-400">Tratamiento confidencial de datos ciudadanos.</span>
+            </div>
+
+            <!-- Alerta de confirmación -->
+            <div id="form-feedback" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm"></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTÓN FLOTANTE DISCRETO (PORTAL DR. JAIME HERRERA) -->
+  <a 
+    href="https://wa.me/573025773118?text=Hola%20Dr.%20Jaime%20Herrera,%20quisiera%20comunicarme%20desde%20su%20portal%20institucional." 
+    target="_blank" 
+    rel="noopener noreferrer" 
+    aria-label="WhatsApp del portal del Dr. Jaime Herrera"
+    class="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-emeraldInst-600 hover:bg-emeraldInst-700 text-white shadow-xl border border-white/20 transition duration-200"
+  >
+    <i data-lucide="message-circle" class="w-5 h-5 shrink-0"></i>
+    <span class="hidden sm:inline text-xs font-bold tracking-wide">WhatsApp Directo</span>
+  </a>
+
+  <!-- PIE DE PÁGINA INSTITUCIONAL -->
+  <footer class="bg-navy-950 text-slate-400 py-10 border-t border-white/10 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      
+      <!-- Fila superior: Identidad del portal y derechos -->
+      <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 pb-6 border-b border-white/10">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded bg-navy-900 border border-gold-500/50 flex items-center justify-center font-serif font-bold text-gold-400">JH</div>
+          <div>
+            <span class="text-white font-semibold block">Dr. Jaime Andrés Herrera Molina</span>
+            <span class="text-xs text-slate-400">Portal Institucional · Carepa, Antioquia</span>
+          </div>
+        </div>
+        <div class="text-xs text-slate-500 sm:text-right">
+          <p>© 2026 Todos los derechos reservados · «Carepa somos todos»</p>
+        </div>
+      </div>
+
+      <!-- Fila inferior: Recuadros de Agencia ADEN Digital -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        
+        <!-- Recuadro 1: Desarrollado por Agencia ADEN Digital -->
+        <div class="inline-flex flex-wrap items-center justify-between gap-3 px-4 py-3 rounded-xl bg-navy-900/90 border border-white/10 text-xs">
+          <span class="text-slate-300">
+            Desarrollado por <strong class="text-white font-semibold">Agencia ADEN Digital</strong>:
+          </span>
+          <a 
+            href="https://agencia-aden.vercel.app/" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold-500/15 hover:bg-gold-500/25 text-gold-400 font-semibold border border-gold-500/30 transition"
+          >
+            Visítanos aquí
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+        <!-- Recuadro 2: Contacto directo con la agencia por WhatsApp -->
+        <div class="inline-flex flex-wrap items-center justify-between gap-3 px-4 py-3 rounded-xl bg-navy-900/90 border border-white/10 text-xs">
+          <span class="text-slate-300">Contacto directo con la agencia:</span>
+          <a 
+            href="https://wa.me/573215467418?text=Hola%20Agencia%20ADEN%20Digital,%20quisiera%20informaci%C3%B3n%20sobre%20desarrollo%20web." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emeraldInst-600/20 hover:bg-emeraldInst-600/35 text-emerald-300 font-semibold border border-emerald-500/30 transition"
+          >
+            <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+            WhatsApp 321 546 7418
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE LECTURA COMPLETA DE NOTICIA -->
+  <div id="article-modal" class="fixed inset-0 z-50 hidden bg-navy-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="relative h-64 sm:h-80 bg-navy-900">
+        <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
+        <button onclick="closeArticleModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-navy-950/80 text-white hover:bg-navy-900 flex items-center justify-center transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+        <span id="modal-category" class="absolute bottom-4 left-6 px-3 py-1 rounded-full bg-gold-500 text-navy-950 text-xs font-bold"></span>
+      </div>
+      <div class="p-6 sm:p-8 space-y-4">
+        <div class="flex items-center gap-2 text-xs text-slate-500 font-medium">
+          <i data-lucide="calendar" class="w-3
