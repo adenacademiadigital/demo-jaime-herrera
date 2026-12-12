@@ -6,7 +6,7 @@
   <title>Dr. Jaime Herrera Molina | Liderazgo, Salud y Gestión Pública — Carepa</title>
   <meta name="description" content="Portal institucional del Dr. Jaime Andrés Herrera Molina. Odontólogo, especialista en Gerencia y Auditoría en Salud y Finanzas Públicas. Liderazgo social y comunitario en Carepa, Antioquia." />
   
-  <!-- Tipografías Institucionales: Playfair Display (Autoridad) + Plus Jakarta Sans (Modernidad y lectura) -->
+  <!-- Tipografías Institucionales -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -92,7 +92,6 @@
   <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/80 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-20">
-        <!-- Monograma Institucional JH -->
         <a href="#inicio" class="flex items-center gap-3.5 group">
           <div class="w-11 h-11 rounded-lg bg-navy-900 border border-gold-500/60 flex items-center justify-center shadow-sm group-hover:bg-navy-800 transition">
             <span class="font-serif text-xl font-bold tracking-tight text-gold-400">JH</span>
@@ -103,7 +102,6 @@
           </div>
         </a>
 
-        <!-- Menú Desktop -->
         <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-700">
           <a href="#trayectoria" class="hover:text-navy-900 transition">Trayectoria</a>
           <a href="#ejes" class="hover:text-navy-900 transition">Visión y Ejes</a>
@@ -115,14 +113,12 @@
           </a>
         </nav>
 
-        <!-- Botón Menú Móvil -->
         <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-navy-900 hover:bg-slate-100" aria-label="Abrir menú">
           <i data-lucide="menu" class="w-6 h-6"></i>
         </button>
       </div>
     </div>
 
-    <!-- Menú Desplegable Móvil -->
     <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
       <a href="#trayectoria" class="block py-2 px-3 rounded-md text-slate-700 hover:bg-slate-50 font-medium">Trayectoria Profesional y Política</a>
       <a href="#ejes" class="block py-2 px-3 rounded-md text-slate-700 hover:bg-slate-50 font-medium">Ejes de Gestión Comunitaria</a>
@@ -137,7 +133,6 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
         
-        <!-- Columna Texto -->
         <div class="lg:col-span-7 space-y-6">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-gold-500/40 text-gold-400 text-xs font-semibold tracking-wider uppercase">
             <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
@@ -152,7 +147,6 @@
             Soy <strong>Jaime Andrés Herrera Molina</strong>, odontólogo de la Universidad de Antioquia, especialista en Gerencia y Auditoría en Salud y Finanzas Públicas. He dedicado más de dos décadas al servicio hospitalario en Urabá y al liderazgo social bajo una convicción firme: <strong>Carepa somos todos</strong>.
           </p>
 
-          <!-- Botones de Acción -->
           <div class="flex flex-wrap gap-4 pt-2">
             <a href="#trayectoria" class="px-6 py-3.5 rounded-lg bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm sm:text-base transition shadow-lg inline-flex items-center gap-2">
               Conoce mi trayectoria
@@ -164,7 +158,6 @@
             </a>
           </div>
 
-          <!-- Indicadores de Respaldo -->
           <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-xl">
             <div>
               <span class="block font-serif text-2xl sm:text-3xl font-bold text-gold-400">+25 años</span>
@@ -188,9 +181,9 @@
             <div class="relative rounded-2xl overflow-hidden border-2 border-gold-500/40 bg-navy-800 shadow-2xl">
               <img 
                 src="images/hero.jpg" 
+                data-filename="hero.jpg"
                 alt="Dr. Jaime Andrés Herrera Molina" 
-                class="w-full h-[460px] object-cover object-top"
-                onerror="this.src='https://placehold.co/600x750/132F54/FFFFFF?text=Dr.+Jaime+Herrera'"
+                class="w-full h-[460px] object-cover object-top smart-img"
               />
               <div class="bg-navy-950/95 px-6 py-4 border-t border-white/10 flex items-center justify-between">
                 <div>
@@ -222,7 +215,6 @@
         </p>
       </div>
 
-      <!-- Dos Columnas Equilibradas -->
       <div class="grid lg:grid-cols-2 gap-10">
         
         <!-- COLUMNA 1: SALUD, ODONTOLOGÍA Y GERENCIA PÚBLICA -->
@@ -230,9 +222,9 @@
           <div class="h-72 overflow-hidden relative bg-navy-900">
             <img 
               src="images/salud-gerencia.jpg" 
+              data-filename="salud-gerencia.jpg"
               alt="Dr. Jaime Herrera en gestión hospitalaria y salud" 
-              class="w-full h-full object-cover object-center"
-              onerror="this.src='https://placehold.co/800x500/0B1F3A/FFFFFF?text=Vocacion+en+Salud+y+Gerencia'"
+              class="w-full h-full object-cover object-center smart-img"
             />
             <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-navy-950/90 via-navy-950/50 to-transparent p-6">
               <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emeraldInst-600 text-white text-xs font-semibold">
@@ -250,7 +242,6 @@
                 Graduado como <strong>Odontólogo de la Universidad de Antioquia</strong> (1996), fortaleció su perfil administrativo como <strong>Especialista en Finanzas Públicas</strong> (Universidad Católica Luis Amigó, 1997) y <strong>Especialista en Gerencia y Auditoría en Salud</strong> (Universidad CES / U. de Antioquia, 2002).
               </p>
 
-              <!-- Hitos Laborales Destacados -->
               <div class="mt-6 space-y-3 border-l-2 border-emeraldInst-600 pl-4">
                 <div>
                   <span class="text-xs font-bold text-emeraldInst-700 uppercase">Gerencia Hospitalaria Regional</span>
@@ -267,7 +258,6 @@
               </div>
             </div>
 
-            <!-- Botón desplegable para ver hoja de vida cronológica completa -->
             <div>
               <button onclick="toggleCronologia()" class="text-sm font-semibold text-navy-900 hover:text-emeraldInst-700 inline-flex items-center gap-1.5 transition">
                 <i data-lucide="list-checks" class="w-4 h-4 text-gold-600"></i>
@@ -292,9 +282,9 @@
           <div class="h-72 overflow-hidden relative bg-navy-900">
             <img 
               src="images/politico.jpg" 
+              data-filename="politico.jpg"
               alt="Dr. Jaime Herrera en encuentro comunitario en Carepa" 
-              class="w-full h-full object-cover object-top"
-              onerror="this.src='https://placehold.co/800x500/0B1F3A/FFFFFF?text=Liderazgo+Social+y+Politico'"
+              class="w-full h-full object-cover object-top smart-img"
             />
             <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-navy-950/90 via-navy-950/50 to-transparent p-6">
               <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gold-500 text-navy-950 text-xs font-bold">
@@ -328,7 +318,6 @@
               </div>
             </div>
 
-            <!-- Cita destacada -->
             <blockquote class="p-4 rounded-xl bg-navy-900 text-white border-l-4 border-gold-400">
               <p class="font-serif italic text-sm text-slate-100">
                 «El verdadero liderazgo no aparece cada cuatro años; se construye todos los días escuchando a nuestra gente en cada barrio y cada vereda. Porque Carepa somos todos.»
@@ -357,7 +346,6 @@
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <!-- Tarjeta 1 -->
         <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
           <div class="w-12 h-12 rounded-xl bg-emeraldInst-600/10 text-emeraldInst-700 flex items-center justify-center mb-5">
             <i data-lucide="heart-pulse" class="w-6 h-6"></i>
@@ -368,7 +356,6 @@
           </p>
         </div>
 
-        <!-- Tarjeta 2 -->
         <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
           <div class="w-12 h-12 rounded-xl bg-navy-900/10 text-navy-900 flex items-center justify-center mb-5">
             <i data-lucide="landmark" class="w-6 h-6"></i>
@@ -379,7 +366,6 @@
           </p>
         </div>
 
-        <!-- Tarjeta 3 -->
         <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
           <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-600 flex items-center justify-center mb-5">
             <i data-lucide="sprout" class="w-6 h-6"></i>
@@ -390,7 +376,6 @@
           </p>
         </div>
 
-        <!-- Tarjeta 4 -->
         <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
           <div class="w-12 h-12 rounded-xl bg-emeraldInst-600/10 text-emeraldInst-700 flex items-center justify-center mb-5">
             <i data-lucide="hand-heart" class="w-6 h-6"></i>
@@ -405,7 +390,7 @@
       <!-- Franja Visual Despacho + Comunidad -->
       <div class="mt-12 grid md:grid-cols-2 gap-6">
         <div class="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm grid sm:grid-cols-5">
-          <img src="images/despacho.jpg" alt="Dr. Jaime Herrera en planificación institucional" class="sm:col-span-2 w-full h-52 sm:h-full object-cover" onerror="this.src='https://placehold.co/400x400/132F54/FFFFFF?text=Planificacion'" />
+          <img src="images/despacho.jpg" data-filename="despacho.jpg" alt="Dr. Jaime Herrera en planificación institucional" class="sm:col-span-2 w-full h-52 sm:h-full object-cover smart-img" />
           <div class="sm:col-span-3 p-6 flex flex-col justify-center">
             <span class="text-xs font-bold uppercase tracking-wider text-navy-700">Planificación y Rigor</span>
             <h4 class="font-serif text-lg font-bold text-navy-900 mt-1">Capacidad técnica para ejecutar</h4>
@@ -416,7 +401,7 @@
         </div>
 
         <div class="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm grid sm:grid-cols-5">
-          <img src="images/comunidad-ninos.jpg" alt="Dr. Jaime Herrera compartiendo con niños en Carepa" class="sm:col-span-2 w-full h-52 sm:h-full object-cover" onerror="this.src='https://placehold.co/400x400/0D7A5F/FFFFFF?text=Comunidad'" />
+          <img src="images/comunidad-ninos.jpg" data-filename="comunidad-ninos.jpg" alt="Dr. Jaime Herrera compartiendo con niños en Carepa" class="sm:col-span-2 w-full h-52 sm:h-full object-cover smart-img" />
           <div class="sm:col-span-3 p-6 flex flex-col justify-center">
             <span class="text-xs font-bold uppercase tracking-wider text-emeraldInst-700">Cercanía Humana</span>
             <h4 class="font-serif text-lg font-bold text-navy-900 mt-1">Compromiso con la niñez y las familias</h4>
@@ -429,7 +414,7 @@
     </div>
   </section>
 
-  <!-- 4. SALA DE PRENSA / NOTICIAS Y ACTUALIDAD (SECCIÓN CLAVE INTERACTIVA) -->
+  <!-- 4. SALA DE PRENSA / NOTICIAS Y ACTUALIDAD (TARJETAS GARANTIZADAS EN HTML) -->
   <section id="sala-prensa" class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
@@ -443,16 +428,102 @@
           </p>
         </div>
 
-        <!-- Botón Demo para mostrar al Dr. Jaime cómo se publican noticias fácilmente -->
         <button onclick="openPublisherModal()" class="self-start md:self-auto px-4 py-2.5 rounded-lg border border-navy-900/20 bg-slate-50 hover:bg-navy-900 hover:text-white text-navy-900 text-xs font-bold transition inline-flex items-center gap-2 shadow-sm">
           <i data-lucide="plus-circle" class="w-4 h-4 text-gold-500"></i>
           Simular nueva publicación (Demo CMS)
         </button>
       </div>
 
-      <!-- Cuadrícula Dinámica de Noticias -->
+      <!-- Cuadrícula de Noticias (Las 3 noticias base siempre visibles + nuevas simuladas al inicio) -->
       <div id="news-grid" class="grid md:grid-cols-3 gap-8">
-        <!-- Las tarjetas se renderizan desde JavaScript para permitir lectura completa y simulación en vivo -->
+        
+        <!-- NOTICIA 1 -->
+        <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg transition duration-300 flex flex-col">
+          <div class="relative h-56 bg-navy-900 overflow-hidden group cursor-pointer" onclick="openArticleModal(1)">
+            <img src="images/noticia1.jpg" data-filename="noticia1.jpg" alt="Diálogo abierto con las familias de la zona rural de Carepa" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 smart-img" />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-navy-950/85 text-gold-400 text-[11px] font-bold backdrop-blur-sm">
+              Territorio y Ruralidad
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center gap-1.5 text-xs text-slate-400 font-medium mb-2">
+                <i data-lucide="calendar" class="w-3.5 h-3.5 text-emeraldInst-600"></i>
+                <span>17 de noviembre de 2026</span>
+              </div>
+              <h3 onclick="openArticleModal(1)" class="font-serif text-xl font-bold text-navy-900 hover:text-emeraldInst-700 cursor-pointer transition leading-snug">
+                Diálogo abierto con las familias de la zona rural de Carepa
+              </h3>
+              <p class="text-slate-600 text-sm leading-relaxed mt-2.5">
+                Nos sentamos a conversar con las familias rurales sobre las prioridades de sus veredas, compartiendo con la niñez y recogiendo propuestas para mejorar su comunidad.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-slate-100">
+              <button onclick="openArticleModal(1)" class="text-xs font-bold text-navy-900 hover:text-emeraldInst-700 inline-flex items-center gap-1.5 transition">
+                Leer nota completa <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- NOTICIA 2 -->
+        <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg transition duration-300 flex flex-col">
+          <div class="relative h-56 bg-navy-900 overflow-hidden group cursor-pointer" onclick="openArticleModal(2)">
+            <img src="images/noticia2.jpg" data-filename="noticia2.jpg" alt="Más de 2.000 personas se reunieron en el Coliseo del Oasis" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 smart-img" />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-navy-950/85 text-gold-400 text-[11px] font-bold backdrop-blur-sm">
+              Encuentro Comunitario
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center gap-1.5 text-xs text-slate-400 font-medium mb-2">
+                <i data-lucide="calendar" class="w-3.5 h-3.5 text-emeraldInst-600"></i>
+                <span>26 de septiembre de 2026</span>
+              </div>
+              <h3 onclick="openArticleModal(2)" class="font-serif text-xl font-bold text-navy-900 hover:text-emeraldInst-700 cursor-pointer transition leading-snug">
+                Más de 2.000 personas se reunieron en el Coliseo del Oasis
+              </h3>
+              <p class="text-slate-600 text-sm leading-relaxed mt-2.5">
+                Una noche inolvidable de integración familiar y gratitud ciudadana en Carepa, con la participación masiva de líderes, familias y voluntarios.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-slate-100">
+              <button onclick="openArticleModal(2)" class="text-xs font-bold text-navy-900 hover:text-emeraldInst-700 inline-flex items-center gap-1.5 transition">
+                Leer nota completa <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- NOTICIA 3 -->
+        <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg transition duration-300 flex flex-col">
+          <div class="relative h-56 bg-navy-900 overflow-hidden group cursor-pointer" onclick="openArticleModal(3)">
+            <img src="images/noticia3.jpg" data-filename="noticia3.jpg" alt="Entrevista en Urabá Noticias" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 smart-img" />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-navy-950/85 text-gold-400 text-[11px] font-bold backdrop-blur-sm">
+              Medios y Actualidad
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center gap-1.5 text-xs text-slate-400 font-medium mb-2">
+                <i data-lucide="calendar" class="w-3.5 h-3.5 text-emeraldInst-600"></i>
+                <span>11 de diciembre de 2026</span>
+              </div>
+              <h3 onclick="openArticleModal(3)" class="font-serif text-xl font-bold text-navy-900 hover:text-emeraldInst-700 cursor-pointer transition leading-snug">
+                Entrevista en Urabá Noticias: visión, trayectoria y retos para Carepa
+              </h3>
+              <p class="text-slate-600 text-sm leading-relaxed mt-2.5">
+                En conversación con el espacio periodístico «La Parada», el Dr. Jaime Herrera compartió su historia de servicio y su visión para el futuro del municipio.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-slate-100">
+              <button onclick="openArticleModal(3)" class="text-xs font-bold text-navy-900 hover:text-emeraldInst-700 inline-flex items-center gap-1.5 transition">
+                Leer nota completa <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
@@ -501,12 +572,11 @@
     </div>
   </section>
 
-  <!-- 6. CANAL DIRECTO CON LA COMUNIDAD (CONTACTO Y BUZÓN CIUDADANO) -->
+  <!-- 6. CANAL DIRECTO CON LA COMUNIDAD -->
   <section id="contacto" class="py-20 bg-navy-900 text-white relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-start">
         
-        <!-- Información de Contacto Directo -->
         <div class="lg:col-span-5 space-y-6">
           <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Escucha Activa</span>
           <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">
@@ -517,7 +587,6 @@
           </p>
 
           <div class="space-y-4 pt-2">
-            <!-- Botón WhatsApp Institucional -->
             <a href="https://wa.me/573025773118?text=Hola%20Dr.%20Jaime%20Herrera,%20le%20escribo%20desde%20su%20portal%20institucional." target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 rounded-xl bg-emeraldInst-600 hover:bg-emeraldInst-700 transition shadow-lg">
               <div class="w-11 h-11 rounded-lg bg-white/15 flex items-center justify-center shrink-0">
                 <i data-lucide="phone-call" class="w-5 h-5 text-white"></i>
@@ -528,7 +597,6 @@
               </div>
             </a>
 
-            <!-- Correo Oficial -->
             <a href="mailto:comunicaciones@jaimeherrera.com.co" class="flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-white/15 hover:bg-white/10 transition">
               <div class="w-11 h-11 rounded-lg bg-gold-500/20 flex items-center justify-center shrink-0">
                 <i data-lucide="mail" class="w-5 h-5 text-gold-400"></i>
@@ -540,7 +608,6 @@
             </a>
           </div>
 
-          <!-- Redes Sociales -->
           <div class="pt-4">
             <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-3">Redes Sociales Oficiales</p>
             <div class="flex flex-wrap gap-3">
@@ -554,7 +621,6 @@
           </div>
         </div>
 
-        <!-- Formulario Buzón Ciudadano -->
         <div class="lg:col-span-7 bg-white text-slate-800 rounded-2xl p-8 sm:p-10 shadow-2xl">
           <h3 class="font-serif text-2xl font-bold text-navy-900">Buzón Ciudadano Digital</h3>
           <p class="text-slate-500 text-sm mt-1 mb-6">Complete los datos y su mensaje llegará directamente a nuestro equipo de gestión comunitaria.</p>
@@ -601,7 +667,6 @@
               <span class="text-xs text-slate-400">Tratamiento confidencial de datos ciudadanos.</span>
             </div>
 
-            <!-- Alerta de confirmación -->
             <div id="form-feedback" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm"></div>
           </form>
         </div>
@@ -616,14 +681,14 @@
     target="_blank" 
     rel="noopener noreferrer" 
     aria-label="WhatsApp del portal del Dr. Jaime Herrera"
-    class="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-emeraldInst-600 hover:bg-emeraldInst-700 text-white shadow-xl border border-white/20 transition duration-200"
+    class="fixed bottom-4 right-4 z-30 inline-flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-emeraldInst-600 hover:bg-emeraldInst-700 text-white shadow-xl border border-white/25 transition duration-200"
   >
     <i data-lucide="message-circle" class="w-5 h-5 shrink-0"></i>
     <span class="hidden sm:inline text-xs font-bold tracking-wide">WhatsApp Directo</span>
   </a>
 
-  <!-- PIE DE PÁGINA INSTITUCIONAL -->
-  <footer class="bg-navy-950 text-slate-400 py-10 border-t border-white/10 text-sm">
+  <!-- PIE DE PÁGINA INSTITUCIONAL (CON MARGEN LIBRE PARA QUE EL BOTÓN FLOTANTE NO LO TAPE) -->
+  <footer class="bg-navy-950 text-slate-400 pt-10 pb-20 sm:pb-12 border-t border-white/10 text-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
       
       <!-- Fila superior: Identidad del portal y derechos -->
@@ -640,11 +705,11 @@
         </div>
       </div>
 
-      <!-- Fila inferior: Recuadros de Agencia ADEN Digital -->
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <!-- Fila inferior: Recuadros de Agencia ADEN Digital centrados y despejados de la esquina -->
+      <div class="flex flex-wrap items-center justify-center gap-4 lg:pr-36">
         
         <!-- Recuadro 1: Desarrollado por Agencia ADEN Digital -->
-        <div class="inline-flex flex-wrap items-center justify-between gap-3 px-4 py-3 rounded-xl bg-navy-900/90 border border-white/10 text-xs">
+        <div class="inline-flex flex-wrap items-center justify-center gap-3 px-4 py-3 rounded-xl bg-navy-900/90 border border-white/10 text-xs">
           <span class="text-slate-300">
             Desarrollado por <strong class="text-white font-semibold">Agencia ADEN Digital</strong>:
           </span>
@@ -660,7 +725,7 @@
         </div>
 
         <!-- Recuadro 2: Contacto directo con la agencia por WhatsApp -->
-        <div class="inline-flex flex-wrap items-center justify-between gap-3 px-4 py-3 rounded-xl bg-navy-900/90 border border-white/10 text-xs">
+        <div class="inline-flex flex-wrap items-center justify-center gap-3 px-4 py-3 rounded-xl bg-navy-900/90 border border-white/10 text-xs">
           <span class="text-slate-300">Contacto directo con la agencia:</span>
           <a 
             href="https://wa.me/573215467418?text=Hola%20Agencia%20ADEN%20Digital,%20quisiera%20informaci%C3%B3n%20sobre%20desarrollo%20web." 
@@ -689,4 +754,267 @@
       </div>
       <div class="p-6 sm:p-8 space-y-4">
         <div class="flex items-center gap-2 text-xs text-slate-500 font-medium">
-          <i data-lucide="calendar" class="w-3
+          <i data-lucide="calendar" class="w-3.5 h-3.5 text-emeraldInst-600"></i>
+          <span id="modal-date"></span>
+          <span>·</span>
+          <span>Sala de Prensa Dr. Jaime Herrera</span>
+        </div>
+        <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 leading-tight"></h3>
+        <div id="modal-body" class="text-slate-600 text-sm sm:text-base leading-relaxed space-y-4 pt-2 border-t border-slate-100"></div>
+        
+        <div class="pt-6 border-t border-slate-200 flex flex-wrap justify-between items-center gap-4">
+          <a id="modal-whatsapp-share" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-lg bg-emeraldInst-600 hover:bg-emeraldInst-700 text-white text-xs font-bold inline-flex items-center gap-2 transition">
+            <i data-lucide="share-2" class="w-4 h-4"></i> Compartir nota por WhatsApp
+          </a>
+          <button onclick="closeArticleModal()" class="px-4 py-2 rounded-lg text-slate-600 hover:bg-slate-100 text-xs font-semibold">
+            Cerrar lectura
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DEMO CMS: SIMULADOR DE PUBLICACIÓN DE NOTICIAS -->
+  <div id="publisher-modal" class="fixed inset-0 z-50 hidden bg-navy-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200">
+      <div class="flex justify-between items-center pb-4 border-b border-slate-100">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-emeraldInst-600">Demostración Autoadministrable</span>
+          <h3 class="font-serif text-xl font-bold text-navy-900">Publicar Nueva Nota en Sala de Prensa</h3>
+        </div>
+        <button onclick="closePublisherModal()" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <form id="new-post-form" class="space-y-4 mt-4">
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Categoría</label>
+          <select id="post-cat" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white">
+            <option value="Gestión Territorial">Gestión Territorial</option>
+            <option value="Salud y Bienestar">Salud y Bienestar</option>
+            <option value="Pronunciamiento Oficial">Pronunciamiento Oficial</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Titular de la noticia *</label>
+          <input type="text" id="post-title" required placeholder="Ej. Jornada de salud y diálogo comunitario..." class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Contenido completo *</label>
+          <textarea id="post-content" rows="4" required placeholder="Redacte aquí el comunicado o resumen de la actividad..." class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm"></textarea>
+        </div>
+        <div class="flex justify-end gap-3 pt-2">
+          <button type="button" onclick="closePublisherModal()" class="px-4 py-2.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100">Cancelar</button>
+          <button type="submit" class="px-5 py-2.5 rounded-lg bg-navy-900 text-white text-xs font-bold hover:bg-navy-800 transition">Publicar ahora en la demo</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // 1. Inicializar iconos Lucide de forma segura
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+
+    // 2. Respaldo inteligente de imágenes: busca en images/nombre.jpg, luego en la raíz nombre.jpg, y luego respaldo visual
+    document.querySelectorAll('.smart-img').forEach(img => {
+      let attempt = 0;
+      const filename = img.getAttribute('data-filename');
+      img.addEventListener('error', function() {
+        attempt++;
+        if (attempt === 1 && filename) {
+          this.src = filename; // Intenta cargar desde la raíz si se subió sin carpeta images/
+        } else if (attempt === 2) {
+          this.src = 'https://placehold.co/800x600/0B1F3A/D9B45B?text=Dr.+Jaime+Herrera';
+        }
+      });
+    });
+
+    // 3. Menú móvil
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (mobileBtn && mobileMenu) {
+      mobileBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    // 4. Desplegable de hoja de vida laboral
+    function toggleCronologia() {
+      const box = document.getElementById('cronologia-detalle');
+      const txt = document.getElementById('cronologia-btn-text');
+      const isHidden = box.classList.contains('hidden');
+      box.classList.toggle('hidden');
+      txt.textContent = isHidden 
+        ? 'Ocultar línea de tiempo laboral' 
+        : 'Ver línea de tiempo laboral detallada (1996 – 2020)';
+    }
+
+    // 5. Base de datos de noticias para el modal de lectura y simulador
+    const articles = [
+      {
+        id: 1,
+        category: 'Territorio y Ruralidad',
+        date: '17 de noviembre de 2026',
+        title: 'Diálogo abierto con las familias de la zona rural de Carepa',
+        content: [
+          'En un recorrido cercano por la zona rural de Carepa, el Dr. Jaime Andrés Herrera Molina sostuvo un encuentro directo con familias campesinas para escuchar de primera mano sus necesidades cotidianas y las ideas que nacen desde el propio territorio.',
+          'Durante la jornada también hubo espacio para compartir momentos de integración con los niños y niñas del sector, reafirmando que el desarrollo del municipio debe construirse de la mano de quienes habitan y trabajan el campo carepense.',
+          '«Gracias a quienes nos recibieron y nos contaron lo que viven a diario. De estas conversaciones sinceras salen las mejores propuestas para trabajar juntos por nuestro municipio», destacó el Dr. Herrera.'
+        ],
+        image: 'images/noticia1.jpg',
+        fallbackRoot: 'noticia1.jpg'
+      },
+      {
+        id: 2,
+        category: 'Encuentro Comunitario',
+        date: '26 de septiembre de 2026',
+        title: 'Más de 2.000 personas se reunieron en el Coliseo del Oasis',
+        content: [
+          'El Coliseo del Oasis fue escenario de un multitudinario encuentro comunitario que congregó a más de 2.000 habitantes de distintos barrios y veredas de Carepa en torno a la celebración de Amor y Amistad.',
+          'La jornada estuvo marcada por la alegría, el reencuentro entre vecinos y un mensaje de unidad alrededor de los valores familiares y el sentido de pertenencia por el municipio.',
+          'El Dr. Jaime Herrera agradeció especialmente a cada familia asistente y al equipo de logística y comunicaciones por hacer posible un espacio abierto y fraterno para la comunidad.'
+        ],
+        image: 'images/noticia2.jpg',
+        fallbackRoot: 'noticia2.jpg'
+      },
+      {
+        id: 3,
+        category: 'Medios y Actualidad',
+        date: '11 de diciembre de 2026',
+        title: 'Entrevista en Urabá Noticias: visión, trayectoria y retos para Carepa',
+        content: [
+          'Durante su paso por el programa «La Parada» de Urabá Noticias, el Dr. Jaime Andrés Herrera Molina dialogó sin protocolos sobre su trayectoria profesional en el sector salud, su experiencia gerencial y las motivaciones que impulsan su liderazgo social en Carepa.',
+          'En la entrevista resaltó la importancia de combinar preparación académica y experiencia administrativa con una escucha permanente en el territorio, destacando el potencial de Carepa como municipio modelo de la subregión de Urabá.',
+          '«Nos venimos preparando con seriedad y compromiso para asumir grandes retos en nuestro municipio de Carepa», señaló al cierre del encuentro periodístico.'
+        ],
+        image: 'images/noticia3.jpg',
+        fallbackRoot: 'noticia3.jpg'
+      }
+    ];
+
+    function openArticleModal(id) {
+      const art = articles.find(a => a.id === id);
+      if (!art) return;
+      const img = document.getElementById('modal-img');
+      let modalAttempt = 0;
+      img.src = art.image;
+      img.onerror = function() {
+        modalAttempt++;
+        if (modalAttempt === 1 && art.fallbackRoot) {
+          this.src = art.fallbackRoot;
+        } else {
+          this.src = 'https://placehold.co/800x520/0B1F3A/D9B45B?text=Sala+de+Prensa';
+        }
+      };
+      document.getElementById('modal-category').textContent = art.category;
+      document.getElementById('modal-date').textContent = art.date;
+      document.getElementById('modal-title').textContent = art.title;
+      document.getElementById('modal-body').innerHTML = art.content.map(p => `<p>${p}</p>`).join('');
+      
+      const shareText = encodeURIComponent(`*${art.title}* — Portal Institucional Dr. Jaime Herrera (${art.date})`);
+      document.getElementById('modal-whatsapp-share').href = `https://wa.me/?text=${shareText}`;
+      
+      document.getElementById('article-modal').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function closeArticleModal() {
+      document.getElementById('article-modal').classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    function openPublisherModal() {
+      document.getElementById('publisher-modal').classList.remove('hidden');
+    }
+    function closePublisherModal() {
+      document.getElementById('publisher-modal').classList.add('hidden');
+    }
+
+    // Agregar nueva publicación simulada al inicio de la cuadrícula
+    document.getElementById('new-post-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const cat = document.getElementById('post-cat').value;
+      const title = document.getElementById('post-title').value.trim();
+      const rawContent = document.getElementById('post-content').value.trim();
+      const paragraphs = rawContent.split('\n').filter(p => p.trim() !== '');
+      const newId = Date.now();
+
+      articles.unshift({
+        id: newId,
+        category: cat,
+        date: '12 de diciembre de 2026 (Recién publicado)',
+        title: title,
+        content: paragraphs,
+        image: 'images/comunidad-ninos.jpg',
+        fallbackRoot: 'comunidad-ninos.jpg'
+      });
+
+      const grid = document.getElementById('news-grid');
+      const cardHTML = `
+        <article class="bg-white rounded-2xl border-2 border-gold-400 overflow-hidden shadow-md hover:shadow-lg transition duration-300 flex flex-col">
+          <div class="relative h-56 bg-navy-900 overflow-hidden group cursor-pointer" onclick="openArticleModal(${newId})">
+            <img src="images/comunidad-ninos.jpg" onerror="this.src='comunidad-ninos.jpg'" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-emeraldInst-600 text-white text-[11px] font-bold shadow">
+              ${cat} · Nuevo
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center gap-1.5 text-xs text-slate-400 font-medium mb-2">
+                <i data-lucide="calendar" class="w-3.5 h-3.5 text-emeraldInst-600"></i>
+                <span>12 de diciembre de 2026</span>
+              </div>
+              <h3 onclick="openArticleModal(${newId})" class="font-serif text-xl font-bold text-navy-900 hover:text-emeraldInst-700 cursor-pointer transition leading-snug">
+                ${title}
+              </h3>
+              <p class="text-slate-600 text-sm leading-relaxed mt-2.5">
+                ${paragraphs[0] || rawContent}
+              </p>
+            </div>
+            <div class="pt-3 border-t border-slate-100">
+              <button onclick="openArticleModal(${newId})" class="text-xs font-bold text-navy-900 hover:text-emeraldInst-700 inline-flex items-center gap-1.5 transition">
+                Leer nota completa <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+      grid.insertAdjacentHTML('afterbegin', cardHTML);
+      if (window.lucide) lucide.createIcons();
+
+      this.reset();
+      closePublisherModal();
+    });
+
+    // Buzón Ciudadano
+    document.getElementById('citizen-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('form-nombre').value.trim();
+      const sector = document.getElementById('form-sector').value.trim() || 'Carepa';
+      const tema = document.getElementById('form-tema').value;
+      const mensaje = document.getElementById('form-mensaje').value.trim();
+
+      const waMsg = encodeURIComponent(
+        `Hola Dr. Jaime Herrera, le escribo desde el Buzón Ciudadano:\n` +
+        `• *Nombre:* ${nombre}\n` +
+        `• *Sector:* ${sector}\n` +
+        `• *Tema:* ${tema}\n` +
+        `• *Mensaje:* ${mensaje}`
+      );
+
+      const feedback = document.getElementById('form-feedback');
+      feedback.classList.remove('hidden');
+      feedback.innerHTML = `
+        <p class="font-bold">¡Gracias, ${nombre}! Su mensaje ha sido registrado en el Buzón Ciudadano.</p>
+        <p class="mt-1 text-xs">Si desea atención inmediata, también puede enviarlo directamente al WhatsApp oficial con un clic:</p>
+        <a href="https://wa.me/573025773118?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="mt-2.5 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-emeraldInst-600 text-white text-xs font-bold hover:bg-emeraldInst-700 transition">
+          Enviar copia directa por WhatsApp
+        </a>
+      `;
+    });
+  </script>
+</body>
+</html>
