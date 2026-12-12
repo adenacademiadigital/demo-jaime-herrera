@@ -6,15 +6,11 @@
   <title>Dr. Jaime Herrera Molina | Liderazgo, Salud y Gestión Pública — Carepa</title>
   <meta name="description" content="Portal institucional del Dr. Jaime Andrés Herrera Molina. Odontólogo, especialista en Gerencia y Auditoría en Salud y Finanzas Públicas. Liderazgo social y comunitario en Carepa, Antioquia." />
   
-  <!-- Tipografías Institucionales -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <script>
@@ -414,7 +410,7 @@
     </div>
   </section>
 
-  <!-- 4. SALA DE PRENSA / NOTICIAS Y ACTUALIDAD (TARJETAS GARANTIZADAS EN HTML) -->
+  <!-- 4. SALA DE PRENSA / NOTICIAS Y ACTUALIDAD -->
   <section id="sala-prensa" class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
@@ -434,7 +430,6 @@
         </button>
       </div>
 
-      <!-- Cuadrícula de Noticias (Las 3 noticias base siempre visibles + nuevas simuladas al inicio) -->
       <div id="news-grid" class="grid md:grid-cols-3 gap-8">
         
         <!-- NOTICIA 1 -->
@@ -675,7 +670,7 @@
     </div>
   </section>
 
-  <!-- BOTÓN FLOTANTE DISCRETO (PORTAL DR. JAIME HERRERA) -->
+  <!-- BOTÓN FLOTANTE DISCRETO -->
   <a 
     href="https://wa.me/573025773118?text=Hola%20Dr.%20Jaime%20Herrera,%20quisiera%20comunicarme%20desde%20su%20portal%20institucional." 
     target="_blank" 
@@ -687,11 +682,10 @@
     <span class="hidden sm:inline text-xs font-bold tracking-wide">WhatsApp Directo</span>
   </a>
 
-  <!-- PIE DE PÁGINA INSTITUCIONAL (CON MARGEN LIBRE PARA QUE EL BOTÓN FLOTANTE NO LO TAPE) -->
+  <!-- PIE DE PÁGINA INSTITUCIONAL -->
   <footer class="bg-navy-950 text-slate-400 pt-10 pb-20 sm:pb-12 border-t border-white/10 text-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
       
-      <!-- Fila superior: Identidad del portal y derechos -->
       <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 pb-6 border-b border-white/10">
         <div class="flex items-center gap-3">
           <div class="w-9 h-9 rounded bg-navy-900 border border-gold-500/50 flex items-center justify-center font-serif font-bold text-gold-400">JH</div>
@@ -705,10 +699,7 @@
         </div>
       </div>
 
-      <!-- Fila inferior: Recuadros de Agencia ADEN Digital centrados y despejados de la esquina -->
       <div class="flex flex-wrap items-center justify-center gap-4 lg:pr-36">
-        
-        <!-- Recuadro 1: Desarrollado por Agencia ADEN Digital -->
         <div class="inline-flex flex-wrap items-center justify-center gap-3 px-4 py-3 rounded-xl bg-navy-900/90 border border-white/10 text-xs">
           <span class="text-slate-300">
             Desarrollado por <strong class="text-white font-semibold">Agencia ADEN Digital</strong>:
@@ -724,7 +715,6 @@
           </a>
         </div>
 
-        <!-- Recuadro 2: Contacto directo con la agencia por WhatsApp -->
         <div class="inline-flex flex-wrap items-center justify-center gap-3 px-4 py-3 rounded-xl bg-navy-900/90 border border-white/10 text-xs">
           <span class="text-slate-300">Contacto directo con la agencia:</span>
           <a 
@@ -737,8 +727,8 @@
             WhatsApp 321 546 7418
           </a>
         </div>
-
       </div>
+
     </div>
   </footer>
 
@@ -812,26 +802,40 @@
   </div>
 
   <script>
-    // 1. Inicializar iconos Lucide de forma segura
     if (window.lucide) {
       lucide.createIcons();
     }
 
-    // 2. Respaldo inteligente de imágenes: busca en images/nombre.jpg, luego en la raíz nombre.jpg, y luego respaldo visual
+    function buildImageCandidates(filename) {
+      if (!filename) return [];
+      const base = filename.replace(/\.(jpg|jpeg|png|webp)$/i, '');
+      return [
+        `images/${base}.jpg`,
+        `images/${base}.jpg.png`,
+        `images/${base}.png`,
+        `images/${base}.jpeg`,
+        `${base}.jpg`,
+        `${base}.jpg.png`,
+        `${base}.png`,
+        `${base}.jpeg`
+      ];
+    }
+
     document.querySelectorAll('.smart-img').forEach(img => {
-      let attempt = 0;
       const filename = img.getAttribute('data-filename');
+      const candidates = buildImageCandidates(filename);
+      let idx = 0;
+
       img.addEventListener('error', function() {
-        attempt++;
-        if (attempt === 1 && filename) {
-          this.src = filename; // Intenta cargar desde la raíz si se subió sin carpeta images/
-        } else if (attempt === 2) {
+        idx++;
+        if (idx < candidates.length) {
+          this.src = candidates[idx];
+        } else {
           this.src = 'https://placehold.co/800x600/0B1F3A/D9B45B?text=Dr.+Jaime+Herrera';
         }
       });
     });
 
-    // 3. Menú móvil
     const mobileBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     if (mobileBtn && mobileMenu) {
@@ -840,7 +844,6 @@
       });
     }
 
-    // 4. Desplegable de hoja de vida laboral
     function toggleCronologia() {
       const box = document.getElementById('cronologia-detalle');
       const txt = document.getElementById('cronologia-btn-text');
@@ -851,7 +854,6 @@
         : 'Ver línea de tiempo laboral detallada (1996 – 2020)';
     }
 
-    // 5. Base de datos de noticias para el modal de lectura y simulador
     const articles = [
       {
         id: 1,
@@ -863,8 +865,7 @@
           'Durante la jornada también hubo espacio para compartir momentos de integración con los niños y niñas del sector, reafirmando que el desarrollo del municipio debe construirse de la mano de quienes habitan y trabajan el campo carepense.',
           '«Gracias a quienes nos recibieron y nos contaron lo que viven a diario. De estas conversaciones sinceras salen las mejores propuestas para trabajar juntos por nuestro municipio», destacó el Dr. Herrera.'
         ],
-        image: 'images/noticia1.jpg',
-        fallbackRoot: 'noticia1.jpg'
+        filename: 'noticia1.jpg'
       },
       {
         id: 2,
@@ -876,8 +877,7 @@
           'La jornada estuvo marcada por la alegría, el reencuentro entre vecinos y un mensaje de unidad alrededor de los valores familiares y el sentido de pertenencia por el municipio.',
           'El Dr. Jaime Herrera agradeció especialmente a cada familia asistente y al equipo de logística y comunicaciones por hacer posible un espacio abierto y fraterno para la comunidad.'
         ],
-        image: 'images/noticia2.jpg',
-        fallbackRoot: 'noticia2.jpg'
+        filename: 'noticia2.jpg'
       },
       {
         id: 3,
@@ -889,8 +889,7 @@
           'En la entrevista resaltó la importancia de combinar preparación académica y experiencia administrativa con una escucha permanente en el territorio, destacando el potencial de Carepa como municipio modelo de la subregión de Urabá.',
           '«Nos venimos preparando con seriedad y compromiso para asumir grandes retos en nuestro municipio de Carepa», señaló al cierre del encuentro periodístico.'
         ],
-        image: 'images/noticia3.jpg',
-        fallbackRoot: 'noticia3.jpg'
+        filename: 'noticia3.jpg'
       }
     ];
 
@@ -898,16 +897,18 @@
       const art = articles.find(a => a.id === id);
       if (!art) return;
       const img = document.getElementById('modal-img');
-      let modalAttempt = 0;
-      img.src = art.image;
+      const candidates = buildImageCandidates(art.filename);
+      let idx = 0;
+      img.src = candidates[0] || 'https://placehold.co/800x520/0B1F3A/D9B45B?text=Sala+de+Prensa';
       img.onerror = function() {
-        modalAttempt++;
-        if (modalAttempt === 1 && art.fallbackRoot) {
-          this.src = art.fallbackRoot;
+        idx++;
+        if (idx < candidates.length) {
+          this.src = candidates[idx];
         } else {
           this.src = 'https://placehold.co/800x520/0B1F3A/D9B45B?text=Sala+de+Prensa';
         }
       };
+
       document.getElementById('modal-category').textContent = art.category;
       document.getElementById('modal-date').textContent = art.date;
       document.getElementById('modal-title').textContent = art.title;
@@ -933,7 +934,6 @@
       document.getElementById('publisher-modal').classList.add('hidden');
     }
 
-    // Agregar nueva publicación simulada al inicio de la cuadrícula
     document.getElementById('new-post-form').addEventListener('submit', function(e) {
       e.preventDefault();
       const cat = document.getElementById('post-cat').value;
@@ -948,15 +948,14 @@
         date: '12 de diciembre de 2026 (Recién publicado)',
         title: title,
         content: paragraphs,
-        image: 'images/comunidad-ninos.jpg',
-        fallbackRoot: 'comunidad-ninos.jpg'
+        filename: 'comunidad-ninos.jpg'
       });
 
       const grid = document.getElementById('news-grid');
       const cardHTML = `
         <article class="bg-white rounded-2xl border-2 border-gold-400 overflow-hidden shadow-md hover:shadow-lg transition duration-300 flex flex-col">
           <div class="relative h-56 bg-navy-900 overflow-hidden group cursor-pointer" onclick="openArticleModal(${newId})">
-            <img src="images/comunidad-ninos.jpg" onerror="this.src='comunidad-ninos.jpg'" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <img src="images/comunidad-ninos.jpg" data-filename="comunidad-ninos.jpg" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 smart-img-dynamic" />
             <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-emeraldInst-600 text-white text-[11px] font-bold shadow">
               ${cat} · Nuevo
             </span>
@@ -983,38 +982,22 @@
         </article>
       `;
       grid.insertAdjacentHTML('afterbegin', cardHTML);
-      if (window.lucide) lucide.createIcons();
 
+      const addedImg = grid.firstElementChild.querySelector('.smart-img-dynamic');
+      const cands = buildImageCandidates('comunidad-ninos.jpg');
+      let cIdx = 0;
+      addedImg.addEventListener('error', function() {
+        cIdx++;
+        if (cIdx < cands.length) {
+          this.src = cands[cIdx];
+        } else {
+          this.src = 'https://placehold.co/800x520/0B1F3A/D9B45B?text=Nueva+Publicacion';
+        }
+      });
+
+      if (window.lucide) lucide.createIcons();
       this.reset();
       closePublisherModal();
     });
 
-    // Buzón Ciudadano
     document.getElementById('citizen-form').addEventListener('submit', function(e) {
-      e.preventDefault();
-      const nombre = document.getElementById('form-nombre').value.trim();
-      const sector = document.getElementById('form-sector').value.trim() || 'Carepa';
-      const tema = document.getElementById('form-tema').value;
-      const mensaje = document.getElementById('form-mensaje').value.trim();
-
-      const waMsg = encodeURIComponent(
-        `Hola Dr. Jaime Herrera, le escribo desde el Buzón Ciudadano:\n` +
-        `• *Nombre:* ${nombre}\n` +
-        `• *Sector:* ${sector}\n` +
-        `• *Tema:* ${tema}\n` +
-        `• *Mensaje:* ${mensaje}`
-      );
-
-      const feedback = document.getElementById('form-feedback');
-      feedback.classList.remove('hidden');
-      feedback.innerHTML = `
-        <p class="font-bold">¡Gracias, ${nombre}! Su mensaje ha sido registrado en el Buzón Ciudadano.</p>
-        <p class="mt-1 text-xs">Si desea atención inmediata, también puede enviarlo directamente al WhatsApp oficial con un clic:</p>
-        <a href="https://wa.me/573025773118?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="mt-2.5 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-emeraldInst-600 text-white text-xs font-bold hover:bg-emeraldInst-700 transition">
-          Enviar copia directa por WhatsApp
-        </a>
-      `;
-    });
-  </script>
-</body>
-</html>
